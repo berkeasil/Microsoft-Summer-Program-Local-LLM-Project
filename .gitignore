@@ -1,0 +1,11 @@
+# Environment / secrets
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# App data
+knowledge.db
+uploads/
